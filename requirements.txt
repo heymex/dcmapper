@@ -1,6 +1,6 @@
 fastapi==0.163.2
 uvicorn[standard]==0.30.1
-jinja2==3.1.4
+jinja2==3.1.6
 sqlalchemy==2.0.59
 alembic==1.13.2
 psycopg2-binary==2.9.9
